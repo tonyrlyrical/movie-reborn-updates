@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "channel": "beta",
-  "publishedAt": "2027-01-01T12:13:21Z",
+  "publishedAt": "2027-01-01T12:16:22Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
@@ -11,8 +11,8 @@
     "versionName": "1.0.0",
     "minSupportedVersionCode": 10000,
     "rolloutPercent": 100,
-    "sha256": "c7ae9a8df43ba28b5a9d188208d521c93f7843b30a7c9e22c13096a3bd045bdd",
-    "sizeBytes": 4291861,
+    "sha256": "93225c1af2eb2ae61e5a407004dc0ed6fbc10d45c4e2ee3fa5cc3e484a0efcc5",
+    "sizeBytes": 4291854,
     "mirrors": [
       "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.0/MovieReborn-v1.0.0-release.apk"
     ],
