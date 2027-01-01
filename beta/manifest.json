@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "publishedAt": "2027-01-01T00:00:00Z",
+  "hotConfig": {
+    "configVersion": 1,
+    "emergencyMirrors": []
+  },
+  "android": {
+    "versionCode": 40200,
+    "versionName": "4.2.0",
+    "minSupportedVersionCode": 40200,
+    "rolloutPercent": 100,
+    "sha256": "423700725a508ff185eaf46e63592d04fb0b43088df23623db6e3a935aafdc9f",
+    "sizeBytes": 4158621,
+    "mirrors": [
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v4.2.0/MovieReborn-v4.2.0-release.apk"
+    ],
+    "notes": {
+      "es": [
+        "Rediseño visual completo en temas Carbón, AMOLED y Claro",
+        "Mejoras de idioma, RTL y fluidez en el catálogo"
+      ],
+      "en": [
+        "Complete visual redesign across Carbon, AMOLED, and Light themes",
+        "Locale, RTL, and catalog smoothness improvements"
+      ]
+    },
+    "forceMessage": {
+      "es": "Esta versión ya no es compatible. Actualiza para seguir usando Movie Reborn sin errores.",
+      "en": "This version is no longer supported. Please update to continue using Movie Reborn."
+    }
+  },
+  "windows": {
+    "version": "5.2.1",
+    "minSupportedVersion": "5.2.1",
+    "rolloutPercent": 100,
+    "sha256": "",
+    "sizeBytes": 0,
+    "signature": "",
+    "mirrors": [
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/pc-v5.2.1/MovieReborn_5.2.1_x64-setup.exe"
+    ],
+    "notes": {
+      "es": [
+        "Versión base de Movie Reborn PC v5.2.1"
+      ],
+      "en": [
+        "Movie Reborn PC v5.2.1 base release"
+      ]
+    },
+    "forceMessage": {
+      "es": "Esta versión de Movie Reborn PC ya no es compatible. Actualiza para continuar.",
+      "en": "This version of Movie Reborn PC is no longer supported. Please update to continue."
+    }
+  }
+}
