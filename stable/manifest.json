@@ -1,29 +1,29 @@
 {
   "schema": 1,
   "channel": "stable",
-  "publishedAt": "2027-01-01T00:00:00Z",
+  "publishedAt": "2027-01-01T12:08:04Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
   },
   "android": {
-    "versionCode": 40200,
-    "versionName": "4.2.0",
-    "minSupportedVersionCode": 40200,
+    "versionCode": 10000,
+    "versionName": "1.0.0",
+    "minSupportedVersionCode": 10000,
     "rolloutPercent": 100,
-    "sha256": "423700725a508ff185eaf46e63592d04fb0b43088df23623db6e3a935aafdc9f",
-    "sizeBytes": 4158621,
+    "sha256": "f2c3cd3f2fcbc7efe9e4266bfabcc81ff3ea4ea433936a1004d300e8f5fcb6df",
+    "sizeBytes": 4291863,
     "mirrors": [
-      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v4.2.0/MovieReborn-v4.2.0-release.apk"
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.0/MovieReborn-v1.0.0-release.apk"
     ],
     "notes": {
       "es": [
-        "Rediseño visual completo en temas Carbón, AMOLED y Claro",
-        "Mejoras de idioma, RTL y fluidez en el catálogo"
+        "Lanzamiento inicial Movie Reborn v1.0.0",
+        "Sistema interno de actualizaciones en 2 niveles (opcional y obligatoria)"
       ],
       "en": [
-        "Complete visual redesign across Carbon, AMOLED, and Light themes",
-        "Locale, RTL, and catalog smoothness improvements"
+        "Movie Reborn v1.0.0 initial release",
+        "Built-in two-level update system (optional and mandatory)"
       ]
     },
     "forceMessage": {
