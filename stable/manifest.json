@@ -1,40 +1,36 @@
 {
   "schema": 1,
   "channel": "stable",
-  "publishedAt": "2027-01-02T01:33:00Z",
+  "publishedAt": "2027-01-02T02:41:37Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
   },
   "android": {
-    "versionCode": 10001,
-    "versionName": "1.0.1",
-    "minSupportedVersionCode": 10001,
+    "versionCode": 10002,
+    "versionName": "1.0.2",
+    "minSupportedVersionCode": 10002,
     "rolloutPercent": 100,
-    "sha256": "9cb766290346f8d2e9870141a359fca7dff3c6e70e2a5382de22e04480dd26be",
-    "sizeBytes": 4319068,
+    "sha256": "55df8dad6424a44667f3e470c02495def6e971cf45e1375a99e8bb9fea64827d",
+    "sizeBytes": 4325818,
     "mirrors": [
-      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.1/MovieReborn-v1.0.1-release.apk"
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.2/MovieReborn-v1.0.2-release.apk"
     ],
     "notes": {
       "es": [
-        "Reproducción Local-First para videos descargados desde Inicio, Historial y Mi Lista (funciona en Modo Avión)",
-        "Reutilización completa de caché en descargas (MP4 progresivo, HLS byte-range e init) y ahorro persistente al pausar/reanudar",
-        "Carátulas offline persistentes, caché optimizada de portadas/metadatos y deduplicación en fichas",
-        "Skeletons shimmer 1:1 alineados con las vistas reales (Inicio, Top, Categorías, Búsqueda y Detalle)",
-        "Adelanto +10s/-10s exacto en HLS y selector de descargas por temporada rediseñado"
+        "Nueva identidad MoviePlay con el nuevo logo Gran Play Puro en degradado morado → azul",
+        "Animación de splash nativa ultra suave (acople magnético sin esperas extra en arranque)",
+        "Iconos adaptativos, Material You monocromo, notificaciones y diálogos actualizados en los 14 idiomas"
       ],
       "en": [
-        "Local-First playback for downloaded videos from Home, History, and My List (works in Airplane Mode)",
-        "Full cache reuse for downloads (progressive MP4, HLS byte-range & init) with persistent savings across pause/resume",
-        "Offline-resilient download artwork, smarter image/metadata caching, and singleflight detail deduplication",
-        "1:1 layout-matched shimmer skeletons across Home, Top, Categories, Search, and Detail",
-        "Exact +10s/-10s HLS seek fix and redesigned season download picker"
+        "New MoviePlay identity featuring the Gran Play Puro logo with purple-to-blue gradient",
+        "Silky native splash animation (smooth magnetic dock with zero extra startup delay)",
+        "Updated adaptive icons, Material You monochrome, notification mark, and dialogs across 14 locales"
       ]
     },
     "forceMessage": {
-      "es": "Esta versión ya no es compatible. Actualiza para seguir usando Movie Reborn sin errores.",
-      "en": "This version is no longer supported. Please update to continue using Movie Reborn."
+      "es": "Esta versión ya no es compatible. Actualiza a MoviePlay v1.0.2 para seguir disfrutando sin errores.",
+      "en": "This version is no longer supported. Update to MoviePlay v1.0.2 to continue watching."
     }
   },
   "windows": {
