@@ -1,29 +1,35 @@
 {
   "schema": 1,
   "channel": "beta",
-  "publishedAt": "2027-01-01T12:39:40Z",
+  "publishedAt": "2027-01-02T01:33:00Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
   },
   "android": {
-    "versionCode": 10000,
-    "versionName": "1.0.0",
-    "minSupportedVersionCode": 10000,
+    "versionCode": 10001,
+    "versionName": "1.0.1",
+    "minSupportedVersionCode": 10001,
     "rolloutPercent": 100,
-    "sha256": "f5cc1cc02827eee21ead9c109809189cfe698bd86982fa97e8a9d8ac5a692deb",
-    "sizeBytes": 4296729,
+    "sha256": "9cb766290346f8d2e9870141a359fca7dff3c6e70e2a5382de22e04480dd26be",
+    "sizeBytes": 4319068,
     "mirrors": [
-      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.0/MovieReborn-v1.0.0-release.apk"
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.1/MovieReborn-v1.0.1-release.apk"
     ],
     "notes": {
       "es": [
-        "Lanzamiento inicial Movie Reborn v1.0.0",
-        "Sistema interno de actualizaciones en 2 niveles (opcional y obligatoria)"
+        "Reproducción Local-First para videos descargados desde Inicio, Historial y Mi Lista (funciona en Modo Avión)",
+        "Reutilización completa de caché en descargas (MP4 progresivo, HLS byte-range e init) y ahorro persistente al pausar/reanudar",
+        "Carátulas offline persistentes, caché optimizada de portadas/metadatos y deduplicación en fichas",
+        "Skeletons shimmer 1:1 alineados con las vistas reales (Inicio, Top, Categorías, Búsqueda y Detalle)",
+        "Adelanto +10s/-10s exacto en HLS y selector de descargas por temporada rediseñado"
       ],
       "en": [
-        "Movie Reborn v1.0.0 initial release",
-        "Built-in two-level update system (optional and mandatory)"
+        "Local-First playback for downloaded videos from Home, History, and My List (works in Airplane Mode)",
+        "Full cache reuse for downloads (progressive MP4, HLS byte-range & init) with persistent savings across pause/resume",
+        "Offline-resilient download artwork, smarter image/metadata caching, and singleflight detail deduplication",
+        "1:1 layout-matched shimmer skeletons across Home, Top, Categories, Search, and Detail",
+        "Exact +10s/-10s HLS seek fix and redesigned season download picker"
       ]
     },
     "forceMessage": {
