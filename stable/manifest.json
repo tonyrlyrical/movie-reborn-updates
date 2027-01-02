@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "channel": "stable",
-  "publishedAt": "2027-01-02T06:03:49Z",
+  "publishedAt": "2027-01-02T06:47:23Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
   },
   "android": {
-    "versionCode": 10004,
-    "versionName": "1.0.4",
-    "minSupportedVersionCode": 10002,
+    "versionCode": 10005,
+    "versionName": "1.0.5",
+    "minSupportedVersionCode": 10005,
     "rolloutPercent": 100,
-    "sha256": "23d0000e07628226b316829aa9d430a68cec66d92f6e0f479ac4db4c2dc902d6",
-    "sizeBytes": 4374496,
+    "sha256": "beb32f377f0d560862a47dbf7f6d423b366bd37ec426e0e4e6ab1cdcce6a47b7",
+    "sizeBytes": 4374513,
     "mirrors": [
-      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.4/MovieReborn-v1.0.4-release.apk"
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.5/MovieReborn-v1.0.5-release.apk"
     ],
     "notes": {
       "es": [
-        "Carrusel Hero renovado con transición Crossfade, efecto Ken Burns sutil y arrastre amortiguado con previsualización en vivo",
-        "Eliminado el parpadeo de 'No se encontraron títulos' al cambiar a Top y Explorar, ahora con precarga instantánea y deslizar para actualizar",
-        "Catálogo siempre al día con revalidación silenciosa en segundo plano, recarga real en Ver todo/Especiales y menor consumo de memoria gráfica"
+        "Eliminada de raíz la tarjeta externa de preguntas y respuestas y cualquier banner promocional o enlace web de terceros en el carrusel de Inicio",
+        "Limpieza automática de cachés previas al abrir la app sin perder historial, favoritos ni descargas",
+        "Bloqueo de redirecciones externas desde banners de portada para una navegación 100% enfocada en el catálogo"
       ],
       "en": [
-        "Refreshed Hero carousel with smooth Crossfade transitions, subtle Ken Burns motion, and damped live-preview drag",
-        "Fixed the 'No titles found' flash when switching to Top and Explore, adding instant cache warm-up and pull-to-refresh",
-        "Fresher catalog with quiet background revalidation, real force-refresh in See All/Specials, and lower GPU texture memory usage"
+        "Removed the third-party FAQ card and all upstream external/WebView promo banners from the Home carousel at the root",
+        "Automatic cleanup of previously cached Home feeds on launch without clearing history, favorites, or downloads",
+        "Blocked external browser redirects from Home banners for a clean catalog-only experience"
       ]
     },
     "forceMessage": {
-      "es": "Esta versión ya no es compatible. Actualiza a MoviePlay v1.0.4 para seguir disfrutando sin errores.",
-      "en": "This version is no longer supported. Update to MoviePlay v1.0.4 to continue watching."
+      "es": "Actualización obligatoria disponible. Actualiza a MoviePlay v1.0.5 para continuar disfrutando de una portada limpia y sin errores.",
+      "en": "A required update is available. Please update to MoviePlay v1.0.5 to continue using the app cleanly."
     }
   },
   "windows": {
