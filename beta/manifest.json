@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "channel": "beta",
-  "publishedAt": "2027-01-02T06:47:23Z",
+  "publishedAt": "2027-01-02T08:19:11Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
@@ -14,7 +14,7 @@
     "sha256": "beb32f377f0d560862a47dbf7f6d423b366bd37ec426e0e4e6ab1cdcce6a47b7",
     "sizeBytes": 4374513,
     "mirrors": [
-      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.5/MovieReborn-v1.0.5-release.apk"
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.5/MoviePlay-v1.0.5-release.apk"
     ],
     "notes": {
       "es": [
