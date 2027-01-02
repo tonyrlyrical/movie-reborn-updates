@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "channel": "stable",
-  "publishedAt": "2027-01-02T05:05:46Z",
+  "publishedAt": "2027-01-02T06:03:49Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
   },
   "android": {
-    "versionCode": 10003,
-    "versionName": "1.0.3",
+    "versionCode": 10004,
+    "versionName": "1.0.4",
     "minSupportedVersionCode": 10002,
     "rolloutPercent": 100,
-    "sha256": "0176e0a6b617f506c3516439c6fa3e16d6fac3e1632b20499b57d8c618b37683",
-    "sizeBytes": 4374143,
+    "sha256": "23d0000e07628226b316829aa9d430a68cec66d92f6e0f479ac4db4c2dc902d6",
+    "sizeBytes": 4374496,
     "mirrors": [
-      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.3/MovieReborn-v1.0.3-release.apk"
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.4/MovieReborn-v1.0.4-release.apk"
     ],
     "notes": {
       "es": [
-        "Nuevo diseño de Ajustes y pestaña Mío organizado por secciones con filas limpias y navegación directa",
-        "Soporte y reporte de problemas directo desde la app (sin salir ni necesitar Telegram), incluyendo reportes desde el reproductor y pantalla de error",
-        "Accesos directos al canal oficial (@movieplay_canal) y grupo de comunidad (@movieplay_group) en los 14 idiomas"
+        "Carrusel Hero renovado con transición Crossfade, efecto Ken Burns sutil y arrastre amortiguado con previsualización en vivo",
+        "Eliminado el parpadeo de 'No se encontraron títulos' al cambiar a Top y Explorar, ahora con precarga instantánea y deslizar para actualizar",
+        "Catálogo siempre al día con revalidación silenciosa en segundo plano, recarga real en Ver todo/Especiales y menor consumo de memoria gráfica"
       ],
       "en": [
-        "Redesigned Settings and Mine tab organized by sections with cleaner rows and direct navigation",
-        "Direct in-app support and video issue reporting (no Telegram required), including player and error screen shortcuts",
-        "Direct links to the official Telegram channel (@movieplay_canal) and community group (@movieplay_group) across 14 locales"
+        "Refreshed Hero carousel with smooth Crossfade transitions, subtle Ken Burns motion, and damped live-preview drag",
+        "Fixed the 'No titles found' flash when switching to Top and Explore, adding instant cache warm-up and pull-to-refresh",
+        "Fresher catalog with quiet background revalidation, real force-refresh in See All/Specials, and lower GPU texture memory usage"
       ]
     },
     "forceMessage": {
-      "es": "Esta versión ya no es compatible. Actualiza a MoviePlay v1.0.3 para seguir disfrutando sin errores.",
-      "en": "This version is no longer supported. Update to MoviePlay v1.0.3 to continue watching."
+      "es": "Esta versión ya no es compatible. Actualiza a MoviePlay v1.0.4 para seguir disfrutando sin errores.",
+      "en": "This version is no longer supported. Update to MoviePlay v1.0.4 to continue watching."
     }
   },
   "windows": {
