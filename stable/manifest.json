@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "channel": "stable",
-  "publishedAt": "2027-01-02T08:19:11Z",
+  "publishedAt": "2027-01-02T08:24:21Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
   },
   "android": {
-    "versionCode": 10005,
-    "versionName": "1.0.5",
-    "minSupportedVersionCode": 10005,
+    "versionCode": 10006,
+    "versionName": "1.0.6",
+    "minSupportedVersionCode": 10006,
     "rolloutPercent": 100,
-    "sha256": "beb32f377f0d560862a47dbf7f6d423b366bd37ec426e0e4e6ab1cdcce6a47b7",
-    "sizeBytes": 4374513,
+    "sha256": "5f16dfce16fd64bbdedd084f2bbebe6f200ab547d896ac9a674704250ef688c7",
+    "sizeBytes": 4374518,
     "mirrors": [
-      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.5/MoviePlay-v1.0.5-release.apk"
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.6/MoviePlay-v1.0.6-release.apk"
     ],
     "notes": {
       "es": [
         "Eliminada de raíz la tarjeta externa de preguntas y respuestas y cualquier banner promocional o enlace web de terceros en el carrusel de Inicio",
         "Limpieza automática de cachés previas al abrir la app sin perder historial, favoritos ni descargas",
-        "Bloqueo de redirecciones externas desde banners de portada para una navegación 100% enfocada en el catálogo"
+        "Paquete de actualización estandarizado bajo la marca oficial MoviePlay con firma verificada"
       ],
       "en": [
         "Removed the third-party FAQ card and all upstream external/WebView promo banners from the Home carousel at the root",
         "Automatic cleanup of previously cached Home feeds on launch without clearing history, favorites, or downloads",
-        "Blocked external browser redirects from Home banners for a clean catalog-only experience"
+        "Standardized official MoviePlay signed release package and OTA delivery"
       ]
     },
     "forceMessage": {
-      "es": "Actualización obligatoria disponible. Actualiza a MoviePlay v1.0.5 para continuar disfrutando de una portada limpia y sin errores.",
-      "en": "A required update is available. Please update to MoviePlay v1.0.5 to continue using the app cleanly."
+      "es": "Actualización obligatoria disponible. Actualiza a MoviePlay v1.0.6 para continuar disfrutando de la app sin errores.",
+      "en": "A required update is available. Please update to MoviePlay v1.0.6 to continue using the app."
     }
   },
   "windows": {
