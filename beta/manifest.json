@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "channel": "beta",
-  "publishedAt": "2027-01-02T02:41:37Z",
+  "publishedAt": "2027-01-02T05:05:46Z",
   "hotConfig": {
     "configVersion": 1,
     "emergencyMirrors": []
   },
   "android": {
-    "versionCode": 10002,
-    "versionName": "1.0.2",
+    "versionCode": 10003,
+    "versionName": "1.0.3",
     "minSupportedVersionCode": 10002,
     "rolloutPercent": 100,
-    "sha256": "55df8dad6424a44667f3e470c02495def6e971cf45e1375a99e8bb9fea64827d",
-    "sizeBytes": 4325818,
+    "sha256": "0176e0a6b617f506c3516439c6fa3e16d6fac3e1632b20499b57d8c618b37683",
+    "sizeBytes": 4374143,
     "mirrors": [
-      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.2/MovieReborn-v1.0.2-release.apk"
+      "https://github.com/tonyrlyrical/movie-reborn-updates/releases/download/android-v1.0.3/MovieReborn-v1.0.3-release.apk"
     ],
     "notes": {
       "es": [
-        "Nueva identidad MoviePlay con el nuevo logo Gran Play Puro en degradado morado → azul",
-        "Animación de splash nativa ultra suave (acople magnético sin esperas extra en arranque)",
-        "Iconos adaptativos, Material You monocromo, notificaciones y diálogos actualizados en los 14 idiomas"
+        "Nuevo diseño de Ajustes y pestaña Mío organizado por secciones con filas limpias y navegación directa",
+        "Soporte y reporte de problemas directo desde la app (sin salir ni necesitar Telegram), incluyendo reportes desde el reproductor y pantalla de error",
+        "Accesos directos al canal oficial (@movieplay_canal) y grupo de comunidad (@movieplay_group) en los 14 idiomas"
       ],
       "en": [
-        "New MoviePlay identity featuring the Gran Play Puro logo with purple-to-blue gradient",
-        "Silky native splash animation (smooth magnetic dock with zero extra startup delay)",
-        "Updated adaptive icons, Material You monochrome, notification mark, and dialogs across 14 locales"
+        "Redesigned Settings and Mine tab organized by sections with cleaner rows and direct navigation",
+        "Direct in-app support and video issue reporting (no Telegram required), including player and error screen shortcuts",
+        "Direct links to the official Telegram channel (@movieplay_canal) and community group (@movieplay_group) across 14 locales"
       ]
     },
     "forceMessage": {
-      "es": "Esta versión ya no es compatible. Actualiza a MoviePlay v1.0.2 para seguir disfrutando sin errores.",
-      "en": "This version is no longer supported. Update to MoviePlay v1.0.2 to continue watching."
+      "es": "Esta versión ya no es compatible. Actualiza a MoviePlay v1.0.3 para seguir disfrutando sin errores.",
+      "en": "This version is no longer supported. Update to MoviePlay v1.0.3 to continue watching."
     }
   },
   "windows": {
